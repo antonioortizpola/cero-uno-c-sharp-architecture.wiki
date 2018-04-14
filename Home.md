@@ -7,3 +7,5 @@ Since part of the program is architecture, there are many concepts and theory, a
 If you want to learn more, you can check:
 - [Monero requirements](monero-requeriments)
 - [Glossary](glossary)
+
+If you want to contribute, please read first our [contributing guide](https://github.com/antonioortizpola/cero-uno-c-sharp-architecture/blob/master/CONTRIBUTING.md).

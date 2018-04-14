@@ -1,0 +1,9 @@
+# Welcome to the Monero wiki!
+
+This is a project based on the C# course from [cerouno](https://cerouno.io/).
+
+Since part of the program is architecture, there are many concepts and theory, and there is no silver bullet to design a good system. With this in mind, the second week of the course was designed to review first some design principles and then put this principles to work while we design a little system.
+
+If you want to learn more, you can check:
+- [Monero requirements](monero-requeriments)
+- [Glossary](glossary)
